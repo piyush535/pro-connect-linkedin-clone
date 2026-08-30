@@ -1,0 +1,339 @@
+.container {
+    padding: 1.5rem;
+    background: #f3f2ef;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    min-height: 100vh;
+}
+
+.backDropContainer {
+    width: 100%;
+    height: 220px;
+    background: linear-gradient(135deg, #0a66c2 0%, #004182 100%);
+    position: relative;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.profileAvatar {
+    width: 140px !important;
+    height: 140px !important;
+    object-fit: cover;
+    border-radius: 50%;
+    position: absolute;
+    bottom: -50px;
+    left: 2rem;
+    border: 4px solid #ffffff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    background: #ffffff;
+}
+
+.backDrop__overlay {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    position: absolute;
+    bottom: -50px;
+    left: 2rem;
+    z-index: 4;
+    transition: all 0.25s ease;
+    cursor: pointer;
+    color: white;
+    opacity: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.backDrop__overlay:hover {
+    opacity: 0.85;
+    background: rgba(0, 0, 0, 0.7);
+}
+
+.profileContainer__details {
+    padding-top: 3.5rem;
+    background: #ffffff;
+    padding: 3.5rem 1.8rem 1.8rem;
+    border-radius: 16px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.statusToast {
+    padding: 0.75rem 1.2rem;
+    border-radius: 8px;
+    border: 1px solid;
+    margin-bottom: 1.2rem;
+    font-size: 0.95rem;
+    font-weight: 500;
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-6px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.detailsRow {
+    display: flex;
+    gap: 2rem;
+}
+
+.leftProfileSection {
+    flex: 0.7;
+    display: flex;
+    flex-direction: column;
+}
+
+.rightActivitySection {
+    flex: 0.3;
+    background: #f8fafc;
+    padding: 1.2rem;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.fieldLabel {
+    display: block;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: #555;
+    margin-bottom: 0.35rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.nameUsernameRow {
+    display: flex;
+    align-items: flex-end;
+    gap: 1.2rem;
+}
+
+.nameEdit {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #1a1a1a;
+    padding: 0.5rem 0.8rem;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    outline: none;
+    width: 100%;
+    transition: border-color 0.2s;
+}
+
+.nameEdit:focus {
+    border-color: #0a66c2;
+    box-shadow: 0 0 0 3px rgba(10, 102, 194, 0.15);
+}
+
+.usernameTag {
+    color: #64748b;
+    font-weight: 500;
+    font-size: 1rem;
+    padding: 0.5rem 0;
+}
+
+.currentPostInput {
+    width: 100%;
+    padding: 0.65rem 0.9rem;
+    font-size: 1rem;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.currentPostInput:focus {
+    border-color: #0a66c2;
+    box-shadow: 0 0 0 3px rgba(10, 102, 194, 0.15);
+}
+
+.bioTextarea {
+    width: 100%;
+    padding: 0.75rem 0.9rem;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    outline: none;
+    resize: vertical;
+    font-family: inherit;
+    transition: border-color 0.2s;
+}
+
+.bioTextarea:focus {
+    border-color: #0a66c2;
+    box-shadow: 0 0 0 3px rgba(10, 102, 194, 0.15);
+}
+
+.activityList {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    margin-top: 0.8rem;
+}
+
+.postCard {
+    background: #ffffff;
+    padding: 0.75rem;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+}
+
+.card {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+.card__profileContainer {
+    flex-shrink: 0;
+}
+
+.postCardBody {
+    font-size: 0.88rem;
+    color: #334155;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+
+.workHistorySection {
+    background: #ffffff;
+    padding: 1.8rem;
+    border-radius: 16px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.workHistorySection h4 {
+    font-size: 1.2rem;
+    color: #1e293b;
+    margin-bottom: 1rem;
+}
+
+.workHistoryContainer {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.workHistoryCard {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    padding: 1rem 1.4rem;
+    border-radius: 10px;
+    min-width: 220px;
+}
+
+.workCardHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 0.3rem;
+}
+
+.deleteWorkBtn {
+    background: none;
+    border: none;
+    color: #94a3b8;
+    font-size: 1.3rem;
+    cursor: pointer;
+    line-height: 1;
+    transition: color 0.2s;
+}
+
+.deleteWorkBtn:hover {
+    color: #ef4444;
+}
+
+.addWorkButton {
+    padding: 1rem 1.5rem;
+    background: #ffffff;
+    border: 2px dashed #cbd5e1;
+    border-radius: 10px;
+    color: #0a66c2;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.addWorkButton:hover {
+    border-color: #0a66c2;
+    background: #f0f7ff;
+}
+
+.saveProfileBtn {
+    padding: 0.75rem 1.8rem;
+    background: #0a66c2;
+    border: none;
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 24px;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+    box-shadow: 0 2px 6px rgba(10, 102, 194, 0.3);
+}
+
+.saveProfileBtn:hover {
+    background: #004182;
+}
+
+.saveProfileBtn:active {
+    transform: scale(0.98);
+}
+
+.saveProfileBtn:disabled {
+    background: #94a3b8;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+.commentsContainer {
+    position: fixed;
+    width: 100vw;
+    height: 100vh;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    background: rgba(0, 0, 0, 0.65);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(4px);
+}
+
+.allCommentsContainer {
+    width: 90%;
+    max-width: 480px;
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 1.8rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.inputField {
+    padding: 0.75rem 1rem;
+    outline: none;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    width: 100%;
+    font-size: 0.95rem;
+    transition: border-color 0.2s;
+}
+
+.inputField:focus {
+    border-color: #0a66c2;
+    box-shadow: 0 0 0 3px rgba(10, 102, 194, 0.15);
+}
