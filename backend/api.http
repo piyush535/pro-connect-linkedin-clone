@@ -1,0 +1,19 @@
+POST http://localhost:9080/register HTTP/1.1
+Content-Type: application/json
+
+{
+  "username": "piyush123",
+  "password": "mypassword",
+  "email": "piyush@example.com",
+  "name": "Piyush"
+}
+
+###
+
+POST http://localhost:9080/login HTTP/1.1
+Content-Type: application/json
+
+{
+  "email": "piyush@example.com",
+  "password": "mypassword"
+}
